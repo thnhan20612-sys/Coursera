@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Movies</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Favorite Movies</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Top 3 Movies</h2>
+
+            <ul>
+                <li>Interstellar</li>
+                <li>Inception</li>
+                <li>The Dark Knight</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Movie Posters</h2>
+
+           <img class="poster" src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg">
+           <img class="poster" src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg">
+           <img class="poster" src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+        </section>
+<style>
+.poster-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.poster {
+    width: 250px;
+    height: 375px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.poster:hover {
+    transform: scale(1.05);
+}
+</style>
+
+        <section>
+            <h2>Learn More</h2>
+
+            <p>
+                Visit
+                <a href="https://www.imdb.com" target="_blank">
+                    IMDb
+                </a>
+                to find information about movies.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Favorite Movies Website</p>
+    </footer>
+
+</body>
+
+</html>
